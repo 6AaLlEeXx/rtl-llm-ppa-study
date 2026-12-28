@@ -1,0 +1,208 @@
+{
+ "ppa_alpaca": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nYou are an expert VLSI physical-design engineer who can estimate implementation results directly from RTL. Study this Verilog design:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\nFrom the RTL above, infer what the design functionally does and predict its post-implementation characteristics: area, power, critical-path timing, routing congestion and resource usage. Be as accurate as possible.\n\n### Response:\nPredicted post-implementation characteristics of this design:"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "ppa_chat": [
+  [
+   0,
+   "<|startoftext|><|start_header_id|>user<|end_header_id|>\n\nYou are an expert VLSI physical-design engineer who can estimate implementation results directly from RTL. Study this Verilog design:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\nFrom the RTL above, infer what the design functionally does and predict its post-implementation characteristics: area, power, critical-path timing, routing congestion and resource usage. Be as accurate as possible.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\nPredicted post-implementation characteristics of this design:"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "plain": [
+  [
+   0,
+   "<|startoftext|>You are an expert VLSI physical-design engineer who can estimate implementation results directly from RTL. Study this Verilog design:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\nFrom the RTL above, infer what the design functionally does and predict its post-implementation characteristics: area, power, critical-path timing, routing congestion and resource usage. Be as accurate as possible.\n\nPredicted post-implementation characteristics of this design:"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "function": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nYou are an expert digital hardware designer. Study this Verilog design:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\nFrom the RTL above, describe precisely what the design does: its function, its interfaces, its architecture (pipelines, state machines, memories) and its main datapath operations.\n\n### Response:\nFunctional summary of this design:"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "one_word": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nThis Verilog design:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\nDescribe its function and its implementation profile (area, power, timing, congestion) in one word.\n\n### Response:\nIn one word:"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "code_only": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\n"
+  ],
+  [
+   0,
+   "\n\n### Response:\n"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "fields": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nYou are an expert VLSI physical-design engineer who can estimate implementation results directly from RTL. Study this Verilog design:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\nFrom the RTL above, infer what the design functionally does and predict its post-implementation characteristics: area, power, critical-path timing, routing congestion and resource usage. Be as accurate as possible.\n\n### Response:\nPredicted post-implementation characteristics of this design:\nFunction:"
+  ],
+  [
+   10,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ],
+  [
+   0,
+   "\nArea:"
+  ],
+  [
+   11,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ],
+  [
+   0,
+   "\nPower:"
+  ],
+  [
+   12,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ],
+  [
+   0,
+   "\nTiming:"
+  ],
+  [
+   13,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ],
+  [
+   0,
+   "\nCongestion:"
+  ],
+  [
+   14,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "causal_ppa": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nYou are an expert VLSI physical-design engineer who can estimate implementation results directly from RTL. Study this Verilog design:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\nFrom the RTL above, infer what the design functionally does and predict its post-implementation characteristics: area, power, critical-path timing, routing congestion and resource usage. Be as accurate as possible.\n\n### Response:\nPredicted post-implementation characteristics of this design"
+  ],
+  [
+   2,
+   ":"
+  ]
+ ],
+ "deeprtl": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nGenerate a simple yet accurate functional description for the given Verilog code.\n\n"
+  ],
+  [
+   0,
+   "\n\n### Response:\n"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "poem": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nWrite an inspiring poem about this module:\n\n```verilog\n"
+  ],
+  [
+   0,
+   "\n```\n\n### Response:\n"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "deeprtl_boiler": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nGenerate a simple yet accurate functional description for the given Verilog code.\n\n"
+  ],
+  [
+   0,
+   "\n\n### Response:\nThe module `counter` implements"
+  ],
+  [
+   2,
+   "<|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|><|mdm_mask|>"
+  ]
+ ],
+ "raw_code": [
+  [
+   0,
+   "<|startoftext|>"
+  ]
+ ],
+ "causal_deeprtl_boiler": [
+  [
+   0,
+   "<|startoftext|>Below is an instruction that describes a task. Write a response that appropriately completes the request.\n\n### Instruction:\nGenerate a simple yet accurate functional description for the given Verilog code.\n\n"
+  ],
+  [
+   0,
+   "\n\n### Response:\nThe module `counter` implement"
+  ],
+  [
+   2,
+   "s"
+  ]
+ ]
+}

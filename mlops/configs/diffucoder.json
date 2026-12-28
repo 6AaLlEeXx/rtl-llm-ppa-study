@@ -1,0 +1,4 @@
+{
+  "run_name": "diffucoder-instruct-lora",
+  "model": {"name": "diffucoder-7b-instruct"}
+}

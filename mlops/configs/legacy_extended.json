@@ -1,0 +1,25 @@
+{
+  "run_name": "llada-base-lora",
+  "model": {"name": "llada-8b-base"},
+  "data": {
+    "val_fraction": 0.01,
+    "split_by": "row",
+    "filters": {"min_chars": 32},
+    "deeprtl": {"categories": {"line_level": 1.0, "functional": 1.0, "specs": 1.0}, "mix_share": null,
+                "curriculum": "mix", "replay": 0.0},
+    "cross_leak": {"targets": {}, "threshold": 0.8, "min_tokens": 30}
+  },
+  "objective": {
+    "loss_scope": "full",
+    "complementary_masks": false,
+    "loss_chunk_tokens": null,
+    "eval_masks": "independent"
+  },
+  "training": {
+    "match_arm_token_count": true,
+    "eval_rows": null,
+    "final_eval_full": false,
+    "final_eval_mc_samples": 16,
+    "keep_last_checkpoints": 3
+  }
+}

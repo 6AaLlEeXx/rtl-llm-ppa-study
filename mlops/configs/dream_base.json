@@ -1,0 +1,4 @@
+{
+  "run_name": "dream-base-lora",
+  "model": {"name": "dream-7b-base"}
+}

@@ -1,0 +1,6 @@
+{
+  "run_name": "diffucoder-base-lora",
+  "model": {
+    "name": "diffucoder-7b-base"
+  }
+}

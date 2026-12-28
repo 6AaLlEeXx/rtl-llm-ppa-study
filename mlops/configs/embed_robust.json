@@ -1,0 +1,5 @@
+{
+  "extends": "llada_instruct.json",
+  "embedding": {"robust": {"enabled": true, "num_views": 8, "mask_temperature": 0.15,
+                           "maskable": "code", "pool_over": "answer"}}
+}

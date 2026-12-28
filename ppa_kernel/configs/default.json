@@ -1,0 +1,20 @@
+{
+  "base": {"config": "llada_instruct.json", "overrides": []},
+  "embedding": {},
+  "dataset": {"name": "circuitnet", "data_dir": null, "dedup": 0.8, "dedup_keep": "structure",
+              "leakage_dir": null, "leakage_threshold": 0.8, "ignore_seen": false, "limit": null},
+  "targets": {"kind": "ppa", "names": ["n_cells", "power_total", "max_at", "tns"],
+              "transforms": {"power_total": "log10", "wns": "none", "tns": "signed_log", "max_at": "none",
+                             "n_endpoints": "log10", "n_cells": "log10"},
+              "drop_missing": true},
+  "probe": {"lambda": 1.0},
+  "ntk": {"lora_r": 4, "lora_alpha": 8, "lora_seeds": [0], "transform": "sign_threshold", "keep": 0.1,
+          "outputs": "full", "gradient_checkpointing": true, "backward_batch": null, "keep_features": false,
+          "shard_designs": 32},
+  "kernel": {"layer_weighting": "none", "save_blocks": false, "tile_columns": 8192, "device": "auto"},
+  "krr": {"method": "exact", "lambda_rel": 0.01, "part_weights": [1, 1], "normalize_parts": true, "nystrom_m": 1000,
+          "cg_tol": 1e-6, "cg_max_iter": 1000, "seed": 0},
+  "validation": {"folds": 5, "seed": 0},
+  "metrics": {"mape_eps": 1e-9},
+  "out_dir": null
+}

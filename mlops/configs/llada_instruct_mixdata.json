@@ -1,0 +1,6 @@
+{
+  "extends": "llada_instruct.json",
+  "run_name": "llada-instruct-mixdata",
+  "data": {"sources": ["deeprtl", "openrtlset", "mg_verilog", "verithoughts"]},
+  "training": {"max_steps": 6000}
+}

@@ -1,0 +1,22 @@
+# Environment for the Dream-family diffusion models (DiffuCoder, Dream-Coder) and their Qwen2.5-Coder partners.
+# Their remote model code needs transformers >= 4.46; DiffuCoder records 4.53.0. LLaDA's code is written for
+# 4.38.2 (requirements.txt): keep a separate environment for it, or verify LLaDA here with
+#   python cli.py doctor --model llada-8b-instruct --compare <stamp made in the 4.38.2 environment>
+# Every model must pass `python cli.py doctor --model <name>` once per environment before train / embed.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128     (RTX 50xx)
+torch>=2.7
+transformers==4.53.0
+peft==0.12.0
+datasets==3.2.0
+accelerate
+safetensors
+numpy
+
+# Optional (as in requirements.txt)
+bitsandbytes>=0.45
+tensorboard
+wandb
+yowasp-yosys
+matplotlib
+plotly
+pytest

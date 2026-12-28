@@ -1,0 +1,4 @@
+{
+  "extends": "llada_instruct.json",
+  "embedding": {"pooling": ["code_mean"], "layers": [0.5]}
+}

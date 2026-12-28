@@ -1,0 +1,196 @@
+{
+  "run_name": "dream-coder-base-lora",
+  "output_dir": "runs",
+  "embeddings_dir": "embeddings",
+  "seed": 42,
+  "prompt_style": "auto",
+
+  "model": {
+    "name": "dream-coder-7b-base",
+    "path": null,
+    "check_checkpoint_base": true,
+    "merge_lora": true,
+    "family": "auto",
+    "dtype": "bfloat16",
+    "auto_class": "auto",
+    "mask_token_id": "auto",
+    "prediction_shift": "auto",
+    "require_contract": true,
+    "gradient_checkpointing": true
+  },
+
+  "baseline": {
+    "model": "auto",
+    "path": null,
+    "run_suffix": "auto"
+  },
+
+  "finetune": {
+    "method": "lora",
+    "quantization": "none",
+    "lora": {
+      "r": 32,
+      "alpha": 64,
+      "dropout": 0.05,
+      "use_rslora": false,
+      "target_modules": "auto"
+    },
+    "full": {
+      "trainable_last_n_layers": null,
+      "train_embeddings": false
+    }
+  },
+
+  "data": {
+    "sources": ["deeprtl"],
+    "max_chars": 6000,
+    "max_length": 2048,
+    "val_fraction": 0.02,
+    "split_by": "similarity",
+    "split_threshold": 0.8,
+    "split_min_tokens": 30,
+    "length_filter_models": [],
+    "subsample": null,
+    "num_proc": 8,
+    "cache_dir": "cache",
+    "filters": {
+      "min_chars": 0,
+      "dedup": "normalized",
+      "drop_testbenches": true,
+      "stdcell_keep_prob": 0.1
+    },
+    "deeprtl": {
+      "categories": {"line_level": 0.0, "functional": 1.0, "specs": 1.0},
+      "mix_share": null,
+      "curriculum": "mix",
+      "replay": 0.0
+    },
+    "cross_leak": {
+      "targets": {"circuitnet": "data/circuitNetv3"},
+      "threshold": 0.8,
+      "min_tokens": 30
+    }
+  },
+
+  "objective": {
+    "loss_scope": "code&response",
+    "pad_policy": "eos",
+    "masking": "exact",
+    "t_sampling": "stratified",
+    "eps": 0.001,
+    "complementary_masks": false,
+    "loss_chunk_tokens": 2048,
+    "eval_masks": "complementary"
+  },
+
+  "training": {
+    "lr": 1e-4,
+    "weight_decay": 0.01,
+    "betas": [0.9, 0.95],
+    "optimizer": "adamw",
+    "schedule": "wsd",
+    "warmup_steps": 100,
+    "decay_fraction": 0.1,
+    "min_lr_ratio": 0.1,
+    "micro_batch_size": 1,
+    "grad_accum_steps": 32,
+    "max_tokens_per_micro_batch": null,
+    "eval_max_tokens_per_micro_batch": null,
+    "match_arm_token_count": false,
+    "match_estimate_batches": 512,
+    "max_steps": 3000,
+    "epochs": 1,
+    "max_grad_norm": 1.0,
+    "log_every": 10,
+    "eval_every": 250,
+    "eval_at_start": false,
+    "eval_max_batches": 50,
+    "eval_rows": 512,
+    "final_eval_full": true,
+    "eval_mc_samples": 4,
+    "final_eval_mc_samples": 8,
+    "save_every": 250,
+    "keep_last_checkpoints": null,
+    "resume": true,
+    "tensorboard": false,
+    "wandb": {"enabled": false, "project": "llada-rtl", "entity": null, "mode": "online", "group": null, "tags": []},
+    "num_workers": 2
+  },
+
+  "embedding": {
+    "checkpoint": "auto",
+    "raw_code": false,
+    "prompt": {
+      "preset": "ppa",
+      "head": null,
+      "tail": null,
+      "answer": null
+    },
+    "num_answer_slots": 8,
+    "answer_fields": {
+      "enabled": false,
+      "names": ["Function", "Area", "Power", "Timing", "Congestion"],
+      "pooling": "mean"
+    },
+    "robust": {
+      "enabled": false,
+      "num_views": 8,
+      "mask_temperature": 0.15,
+      "maskable": "code",
+      "pool_over": "answer"
+    },
+    "layers": [0.75],
+    "layer_aggregation": "mean",
+    "pooling": ["answer"],
+    "token_norm": "none",
+    "normalize": true,
+    "max_tokens_per_batch": 16384
+  },
+
+  "rtl": {
+    "repo_url": "https://github.com/NZheludkov/RTL-Dataset.git",
+    "designs_dir": null,
+    "exclude_files": ["latch_map.v"],
+    "dedupe_identical_files": true,
+    "chunk_tokens": 1024,
+    "min_overlap_tokens": 128,
+    "normalize_chunks": true,
+    "out_dir": "auto",
+    "yosys": {
+      "enabled": true,
+      "binary": "auto",
+      "metric": "cells",
+      "transform": "sqrt",
+      "smoothing": 0.05,
+      "timeout_s": 1800,
+      "workers": 4
+    }
+  },
+
+  "simple_features": {
+    "out_dir": "features",
+    "extractors": ["keywords", "tokens", "hw_regex", "hw_yosys"],
+    "tokens": {
+      "path": "auto",
+      "train_sources": ["deeprtl", "verigen"],
+      "max_chars": 60000,
+      "vocab_size": 8000,
+      "top_k": 512,
+      "variance": 0.95,
+      "n_components": null,
+      "max_modules": 300000,
+      "module_count_bins": [1, 2, 3, 5, 9],
+      "min_bin_share": 0.1,
+      "module_weights": "mean",
+      "log_size": true,
+      "num_proc": 8
+    },
+    "hardware": {
+      "hierarchy": "flatten",
+      "liberty": null,
+      "alpha_fanout": 0.1,
+      "timeout_s": 900,
+      "cache_dir": null
+    }
+  }
+}

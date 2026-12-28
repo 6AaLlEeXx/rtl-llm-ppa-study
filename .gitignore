@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments & secrets
+.venv
+.venv/
+venv/
+.env
+.env.*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Logs & experiment tracking
+logs/
+logs_*
+*.log
+wandb/
+
+# Datasets, caches, runs, embeddings & checkpoints
+runs/
+cache/
+embeddings/
+embeddings_sft/
+features/
+plots_*/
+*.csv
+*.pt
+*.pth
+*.safetensors
+!tests/fixtures/**/*.safetensors
+*.bin
+*.ckpt
+
+# Paper build artifacts / local figures
+paper/images/
+data/
+references.bib
+ntk_*_summary.*
+paper_tables_*.txt

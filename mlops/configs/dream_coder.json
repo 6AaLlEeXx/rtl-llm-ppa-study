@@ -1,0 +1,6 @@
+{
+  "run_name": "dream-coder-instruct-lora",
+  "model": {
+    "name": "dream-coder-7b-instruct"
+  }
+}

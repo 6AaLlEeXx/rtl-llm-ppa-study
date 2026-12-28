@@ -1,0 +1,35 @@
+{
+ "predictions": {
+  "102_fifo|toy_a|entk": 43.167,
+  "102_fifo|toy_a|lora_ntk": 43.2508,
+  "102_fifo|toy_a|probe": 43.2446,
+  "102_fifo|toy_a|probe_ntk": 43.1374,
+  "102_fifo|toy_b|entk": 7.36844,
+  "102_fifo|toy_b|lora_ntk": 7.37083,
+  "102_fifo|toy_b|probe": 7.37065,
+  "102_fifo|toy_b|probe_ntk": 7.36759,
+  "103_uart_tx|toy_a|entk": 10.6553,
+  "103_uart_tx|toy_a|lora_ntk": 10.6241,
+  "103_uart_tx|toy_a|probe": 10.6026,
+  "103_uart_tx|toy_a|probe_ntk": 10.6554,
+  "103_uart_tx|toy_b|entk": 5.17624,
+  "103_uart_tx|toy_b|lora_ntk": 5.17375,
+  "103_uart_tx|toy_b|probe": 5.17164,
+  "103_uart_tx|toy_b|probe_ntk": 5.17616,
+  "104_mac|toy_a|entk": 0.248835,
+  "104_mac|toy_a|lora_ntk": 0.25048,
+  "104_mac|toy_a|probe": 0.249182,
+  "104_mac|toy_a|probe_ntk": 0.248256,
+  "104_mac|toy_b|entk": 1.00348,
+  "104_mac|toy_b|lora_ntk": 1.01161,
+  "104_mac|toy_b|probe": 1.00519,
+  "104_mac|toy_b|probe_ntk": 1.0006
+ },
+ "stage_versions": {
+  "embeddings": 1,
+  "grads": 1,
+  "kernels": 1,
+  "probe": 1,
+  "results": 1
+ }
+}

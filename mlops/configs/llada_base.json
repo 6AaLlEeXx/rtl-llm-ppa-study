@@ -1,0 +1,6 @@
+{
+  "run_name": "llada-base-lora",
+  "model": {
+    "name": "llada-8b-base"
+  }
+}
