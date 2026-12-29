@@ -102,10 +102,14 @@ python scripts/plot_sft_training_curves.py
 ## Citation
 
 ```bibtex
-@article{rtl_llm_ppa_2026,
-  title   = {How LLMs Learn Hardware Representations: Decontamination, Feature Learning, and Readout Design for RTL PPA Prediction},
-  author  = {Author, First and Author, Second},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+@misc{rtl_llm_ppa_2026,
+  title     = {How LLMs Learn Hardware Representations: Decontamination, Feature Learning, and Readout Design for RTL PPA Prediction},
+  author    = {Malyshev, Viktor and Saibodalov, Marat},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25750485},
+  url       = {https://doi.org/10.5281/zenodo.25750485},
+  note      = {Preprint (v1). Code available at \url{https://github.com/6AaLlEeXx/rtl-llm-ppa-study}}
 }
+
 ```
