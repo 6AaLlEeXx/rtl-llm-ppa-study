@@ -46,7 +46,7 @@ plots_*/
 
 # Paper build artifacts / local figures
 paper/images/
-data/
+/data/
 references.bib
 ntk_*_summary.*
 paper_tables_*.txt
