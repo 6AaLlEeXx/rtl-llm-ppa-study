@@ -1,0 +1,18 @@
+# PyTorch with a CUDA 12.8+ build is required for RTX 50xx (Blackwell, sm_120), e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+
+# LLaDA's remote modeling code is written for this version (LLaDA README).
+transformers==4.38.2
+# Newest PEFT / datasets that still work with transformers 4.38.2
+peft==0.12.0
+datasets==3.2.0
+accelerate
+safetensors
+numpy
+
+# Optional
+bitsandbytes>=0.45     # finetune.quantization = 4bit/8bit, 8-bit optimizers
+tensorboard            # training.tensorboard = true
+yowasp-yosys           # Yosys chunk weights when no system `yosys` is installed
+matplotlib             # plot_metrics.py
+plotly                 # plot_metrics.py --html (interactive)

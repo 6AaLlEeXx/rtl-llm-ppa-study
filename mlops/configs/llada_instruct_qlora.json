@@ -1,0 +1,6 @@
+{
+  "extends": "llada_instruct.json",
+  "run_name": "llada-instruct-qlora",
+  "finetune": {"quantization": "4bit"},
+  "training": {"micro_batch_size": 4, "grad_accum_steps": 8}
+}

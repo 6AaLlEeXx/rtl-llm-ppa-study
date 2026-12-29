@@ -1,0 +1,4 @@
+{
+  "run_name": "llada15-lora",
+  "model": {"name": "llada-1.5"}
+}

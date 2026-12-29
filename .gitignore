@@ -1,0 +1,13 @@
+runs/
+ckpt/
+cache/
+embeddings/
+__pycache__/
+*.pyc
+*.bak
+*.log
+*:Zone.Identifier
+features/
+.venv/
+catboost_info/
+data/circuitNetv3/

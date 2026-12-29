@@ -1,0 +1,98 @@
+{
+ "default": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "pool_layers": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "layernorm": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "function_prompt": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "code_only": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "no_normalize": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "fields_mean": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "fields_concat": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "robust": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "robust_masked_full": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "causal": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "causal_pools": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "raw_code": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "raw_code_max_all": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "raw_robust_masked_mean": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "deeprtl": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "deeprtl_boiler": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "deeprtl_boiler_robust": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "causal_raw_code": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "raw_last_token": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "causal_raw_last_token": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "poem": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "causal_poem": {
+  "chunks": 4,
+  "openings_without_module": 0
+ },
+ "causal_deeprtl_boiler": {
+  "chunks": 4,
+  "openings_without_module": 0
+ }
+}

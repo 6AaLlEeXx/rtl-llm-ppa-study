@@ -1,0 +1,17 @@
+{
+  "extends": "llada_instruct.json",
+  "run_name": "quick-test",
+  "data": {
+    "subsample": 3000
+  },
+  "training": {
+    "max_steps": 40,
+    "warmup_steps": 5,
+    "log_every": 5,
+    "eval_every": 20,
+    "save_every": 20,
+    "eval_max_batches": 5,
+    "final_eval_mc_samples": 4,
+    "match_arm_token_count": false
+  }
+}

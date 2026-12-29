@@ -1,0 +1,4 @@
+{
+  "run_name": "llada-instruct-lora",
+  "model": {"name": "llada-8b-instruct"}
+}

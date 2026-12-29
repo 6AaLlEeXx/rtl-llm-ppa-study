@@ -1,0 +1,4 @@
+{
+  "extends": "llada_instruct.json",
+  "embedding": {"prompt": {"preset": "function"}}
+}
